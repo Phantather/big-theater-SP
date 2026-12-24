@@ -1,20 +1,19 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans+Condensed:wght@300;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+          content="width=device-width, initial-scale=1.0">
+    <title>Большой театр</title>
+    <meta name="description" content="Большой театр в Санкт-Петербурге: история, постановки, партнёры и контакты.">
+    <link rel="icon" href="./icons/theater.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans+Condensed:wght@300;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
-    <link rel="stylesheet" href="./css/bootstrap-reboot.min.css">
-    <link rel="stylesheet" href="./css/bootstrap-grid.min.css">
     <link rel="stylesheet" href="./css/animate.css">
     <link rel="stylesheet" href="./css/fontello.css">
     <link rel="stylesheet" href="./css/style.css">
-    <title>Большой театр</title>
 </head>
 <body>
 
@@ -26,23 +25,23 @@
         <div class="promo__social_line"></div>
         <ul class="promo__social_link">
             <li>
-                <a class="icon-instagram" href="#"></a>
+                <a class="icon-instagram" href="#" aria-label="Instagram"></a>
             </li>
             <li>
-                <a class="icon-facebook" href="#"></a>
+                <a class="icon-facebook" href="#" aria-label="Facebook"></a>
             </li>
             <li>
-                <a class="icon-vkontakte" href="#"></a>
+                <a class="icon-vkontakte" href="#" aria-label="ВКонтакте"></a>
             </li>
             <li>
-                <a class="icon-youtube-play" href="#"></a>
+                <a class="icon-youtube-play" href="#" aria-label="YouTube"></a>
             </li>
         </ul>
     </div>
     <div class="container">
         <div class="promo__header">
             <nav>
-                <ul class="menu">
+                <ul id="menu" class="menu">
                     <li id="burger__menu_link1" class="menu__item"><a href="#" class="menu__link">Главная</a></li>
                     <li id="burger__menu_link2" class="menu__item"><a href="#about" class="menu__link">о театре</a></li>
                     <li id="burger__menu_link3" class="menu__item"><a href="#staging" class="menu__link">Наши постановки</a></li>
@@ -50,46 +49,46 @@
                     <li id="burger__menu_link5" class="menu__item"><a href="#maecenas" class="menu__link">контакты</a></li>
                 </ul>
                 <a href="tel:+74951234567" class="menu__phone">+7 495 123-45-67</a>
-                <div class="hamburger">
+                <button type="button" class="hamburger" aria-label="Меню" aria-expanded="false" aria-controls="menu">
                     <span></span>
                     <span></span>
                     <span></span>
-                </div>
+                </button>
             </nav>
         </div>
         <div class="promo__subheader">
-            <div class="promo__subtitile">
+            <h1 class="promo__subtitile">
                 Большой театр
-            </div>
+            </h1>
             <div class="promo__descr">
                 Большо́й теа́тр — петербургский театр, существовавший в 1784—1886 годах,
                 с 1886 года — Петербургская консерватория. Первое постоянное в
                 Санкт-Петербурге, крупнейшее в России и одно из крупнейших театральных
                 зданий в Европе XVIII.
             </div>
-            <button style="outline: none" class="promo__btn">афиша</button>
+            <button type="button" class="promo__btn">афиша</button>
         </div>
         <div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
             <div class="carousel-inner">
                 <div class="carousel-item active">
-                    <img src="./img/slider-container.png" class="d-block w-10" alt="...">
+                    <img src="./img/slider-container.webp" class="d-block w-10" width="370" height="510" alt="Сцена Большого театра">
                 </div>
                 <div class="carousel-item">
-                    <img src="./img/slider-container.png" class="d-block w-10" alt="...">
+                    <img src="./img/slider-container.webp" class="d-block w-10" width="370" height="510" alt="Сцена Большого театра">
                 </div>
                 <div class="carousel-item">
-                    <img src="./img/slider-container.png" class="d-block w-10" alt="...">
+                    <img src="./img/slider-container.webp" class="d-block w-10" width="370" height="510" alt="Сцена Большого театра">
                 </div>
             </div>
             <a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-slide="prev">
                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="sr-only">Previous</span>
-                <span class="slider__prev">Пред</span>
+                <span class="sr-only">Предыдущий слайд</span>
+                <span class="slider__prev" aria-hidden="true">Пред</span>
             </a>
             <a class="carousel-control-next" href="#carouselExampleControls" role="button" data-slide="next">
                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="sr-only">Next</span>
-                <span class="slider__next">След</span>
+                <span class="sr-only">Следующий слайд</span>
+                <span class="slider__next" aria-hidden="true">След</span>
             </a>
         </div>
     </div>
@@ -123,13 +122,13 @@
                     немного о цифрах
                 </div>
                <div class="about__icon1">
-                   <img src="./icons/armchair.png" alt="">
+                   <img src="./icons/armchair.png" width="70" height="70" alt="" loading="lazy">
                    <div class="about__number">
-                       <span>1600</span> посадочный мест
+                       <span>1600</span> посадочных мест
                    </div>
                </div>
                 <div class="about__icon2">
-                    <img src="./icons/theater.png" alt="">
+                    <img src="./icons/theater.png" width="70" height="70" alt="" loading="lazy">
                     <div class="about__number">
                         <span>350</span> лет истории
                     </div>
@@ -137,7 +136,7 @@
             </div>
             <div class="col-md-4 col-lg-4 col-xl-4">
                 <div class="about__image">
-                    <img src="./img/theather.png" alt="">
+                    <img src="./img/theather.webp" width="350" height="292" alt="Здание Большого театра" loading="lazy">
                 </div>
             </div>
         </div>
@@ -150,21 +149,21 @@
     </h2>
     <div class="staging__info wow slideInLeft">
         <div class="staging__item">
-            <img src="./img/staging_img.png" alt="">
+            <img src="./img/staging_img.webp" width="442" height="550" alt="Оскар 2020" loading="lazy">
             <div class="staging__item-text_horizontal">ОСКАР 2020</div>
             <div class="staging__item-text_vertical">сентябрь 2020</div>
         </div>
         <div class="staging__item">
-            <img src="./img/staging_img2.png" alt="">
-            <a class="staging__loupe" href="#"><img class="loupe" src="./icons/loupe.svg" alt=""></a>
+            <img src="./img/staging_img2.webp" width="443" height="550" alt="Сцена из постановки" loading="lazy">
+            <a class="staging__loupe" href="#staging" aria-label="Подробнее о постановке"><img class="loupe" src="./icons/loupe.svg" alt=""></a>
         </div>
         <div class="staging__item">
-            <img src="./img/staging_img3.png" alt="">
+            <img src="./img/staging_img3.webp" width="442" height="550" alt="Золотой грамофон" loading="lazy">
             <div class="staging__item-text_horizontal">золотой грамофон</div>
             <div class="staging__item-text_vertical">июль 2020</div>
         </div>
         <div class="staging__item">
-            <img src="./img/staging_img4.png" alt="">
+            <img src="./img/staging_img4.webp" width="442" height="550" alt="Щелкунчик" loading="lazy">
             <div class="staging__item-text_horizontal">щелкунчик</div>
             <div class="staging__item-text_vertical">май 2020</div>
         </div>
@@ -174,18 +173,18 @@
 
 <section class="achievements">
     <div class="achievements__info wow slideInRight">
-        <img class="main__img" src="./img/achievements_img.png" alt="">
+        <img class="main__img" src="./img/achievements_img.webp" width="1110" height="550" alt="" loading="lazy">
         <div class="achievements__info_data">
             2018
             2019
             2020
         </div>
         <div class="achievements__info_star">
-            <img src="./icons/star.png" alt="">
-            <img src="./icons/star.png" alt="">
-            <img src="./icons/star.png" alt="">
-            <img src="./icons/star.png" alt="">
-            <img src="./icons/star.png" alt="">
+            <img src="./icons/star.png" width="26" height="24" alt="" loading="lazy">
+            <img src="./icons/star.png" width="26" height="24" alt="" loading="lazy">
+            <img src="./icons/star.png" width="26" height="24" alt="" loading="lazy">
+            <img src="./icons/star.png" width="26" height="24" alt="" loading="lazy">
+            <img src="./icons/star.png" width="26" height="24" alt="" loading="lazy">
         </div>
         <div class="achievements__info_text">
             Лучший театр
@@ -203,31 +202,31 @@
         <div class="partner__logo">
             <div class="row">
                 <div class=" col-md-3 col-lg-3  wow slideInRight">
-                    <img src="./icons/logo.png" alt="">
+                    <img src="./icons/logo.png" width="200" height="96" alt="Логотип партнёра" loading="lazy">
                 </div>
                 <div class=" col-md-3 col-lg-3 wow slideInRight">
-                    <img src="./icons/logo.png" alt="">
+                    <img src="./icons/logo.png" width="200" height="96" alt="Логотип партнёра" loading="lazy">
                 </div>
                 <div class=" col-md-3 col-lg-3 wow slideInRight">
-                    <img src="./icons/logo.png" alt="">
+                    <img src="./icons/logo.png" width="200" height="96" alt="Логотип партнёра" loading="lazy">
                 </div>
                 <div class=" col-md-3 col-lg-3 wow slideInRight">
-                    <img src="./icons/logo.png" alt="">
+                    <img src="./icons/logo.png" width="200" height="96" alt="Логотип партнёра" loading="lazy">
                 </div>
 
             </div>
             <div class="row">
                 <div class=" col-md-3 col-lg-3 wow slideInLeft">
-                    <img src="./icons/logo.png" alt="">
+                    <img src="./icons/logo.png" width="200" height="96" alt="Логотип партнёра" loading="lazy">
                 </div>
                 <div class=" col-md-3 col-lg-3 wow slideInLeft">
-                    <img src="./icons/logo.png" alt="">
+                    <img src="./icons/logo.png" width="200" height="96" alt="Логотип партнёра" loading="lazy">
                 </div>
                 <div class=" col-md-3 col-lg-3 wow slideInLeft">
-                    <img src="./icons/logo.png" alt="">
+                    <img src="./icons/logo.png" width="200" height="96" alt="Логотип партнёра" loading="lazy">
                 </div>
                 <div class=" col-md-3 col-lg-3 wow slideInLeft">
-                    <img src="./icons/logo.png" alt="">
+                    <img src="./icons/logo.png" width="200" height="96" alt="Логотип партнёра" loading="lazy">
                 </div>
             </div>
         </div>
@@ -244,30 +243,30 @@
                 <div class="maecenas__contacts">
                     <a href="tel:+78121234555" class="maecenas__contacts_phone1">+7 (812) 123-45-55</a>
                     <a href="tel:+78121234566" class="maecenas__contacts_phone2">+7 (812) 123-45-66</a>
-                    <a href="#" class="maecenas__contacts_mail">info@theater.ru</a>
-                    <a href="#" class="maecenas__contacts_address">г. санкт-петербург, невский 140</a>
+                    <a href="mailto:info@theater.ru" class="maecenas__contacts_mail">info@theater.ru</a>
+                    <a href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C%20%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20140" target="_blank" rel="noopener" class="maecenas__contacts_address">г. санкт-петербург, невский 140</a>
                 </div>
             </div>
             <div class="col-md-4 col-lg-4 wow slideInRight">
                 <div class="check">
                     <form action="">
-                        <label>
-                            <input type="text" class="name" placeholder="Имя"  required/>
-                            <input id="phone__number" type="text"  class="tel" placeholder="Телефон"  required/>
-                        </label>
-                        <label>
-                            <input type="text" class="company" placeholder="Компания"  required/>
-                            <input type="email" class="mail" placeholder="E-mail"/>
-                        </label>
-                        <label>
-                            <textarea class="massage" name="" id="" cols="30" rows="10" placeholder="Сообщение "  required></textarea>
-                            <button style="outline: none" class="check__btn">отправить</button>
-                        </label>
+                        <div class="check__group">
+                            <input type="text" class="name" placeholder="Имя" aria-label="Имя" autocomplete="name" required/>
+                            <input id="phone__number" type="tel" class="tel" placeholder="Телефон" aria-label="Телефон" autocomplete="tel" required/>
+                        </div>
+                        <div class="check__group">
+                            <input type="text" class="company" placeholder="Компания" aria-label="Компания" autocomplete="organization" required/>
+                            <input type="email" class="mail" placeholder="E-mail" aria-label="E-mail" autocomplete="email"/>
+                        </div>
+                        <div class="check__group">
+                            <textarea class="massage" cols="30" rows="10" placeholder="Сообщение " aria-label="Сообщение" required></textarea>
+                            <button type="submit" class="check__btn">отправить</button>
+                        </div>
                     </form>
                     <div class="check__info">
                         * Ваши данные не будут переданы третьим лицам, 100%
                         вероятность. Конфиденциальность мы гарантируем, и защищаем
-                        персональные данные согласно законку ФЗ-52.
+                        персональные данные согласно закону ФЗ-52.
                     </div>
                 </div>
             </div>
@@ -289,18 +288,12 @@
     </div>
 </footer>
 
-<a href="#promo" class="pageup">
+<a href="#promo" class="pageup" aria-label="Наверх">
     <img src="./img/up.svg" alt="">
 </a>
-<script type="text/javascript" src="//code.jquery.com/jquery-1.11.0.min.js"></script>
-<script type="text/javascript" src="//code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
-<script src="js/script.js"></script>
 <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js" integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s" crossorigin="anonymous"></script>
 <script src="js/wow.min.js"></script>
-<script>
-    new WOW().init();
-</script>
+<script src="js/script.js"></script>
 </body>
 </html>

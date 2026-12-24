@@ -1,7 +1,23 @@
 html
   scroll-behavior: smooth
+  @media (prefers-reduced-motion: reduce)
+    scroll-behavior: auto
+// высота по пропорциям, т.к. в разметке заданы width/height
+img
+  height: auto
+// рамка фокуса видна только при навигации с клавиатуры
+button:focus:not(:focus-visible)
+  outline: none
+a:focus-visible, button:focus-visible
+  outline: 2px solid #fff
+  outline-offset: 2px
+.hamburger
+  display: none
+  padding: 0
+  border: none
+  background: none
 .promo
-  background: url("../img/promo-bg.png") center center/cover no-repeat
+  background: url("../img/promo-bg.webp") center center/cover no-repeat
   min-height: 1045px
   position: relative
   &__social
@@ -84,6 +100,7 @@ html
     padding: 266px 0 0 0
     width: 540px
   &__subtitile
+    margin-bottom: 0
     color: #fff
     font-size: 64px
     font-family: 'Open Sans Condensed', sans-serif
@@ -340,6 +357,8 @@ span
         color: #D1A954
         text-decoration: none
 
+.check__group
+  margin-bottom: .5rem
 .check
   margin-top: 100px
   &__info
@@ -442,6 +461,12 @@ footer
   display: none
 
 .pageup
+  opacity: 0
+  visibility: hidden
+  transition: opacity .4s, visibility .4s
+  &_active
+    opacity: 1
+    visibility: visible
   position: fixed
   bottom: 30px
   right: 30px
